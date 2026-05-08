@@ -1,0 +1,12 @@
+{
+  "name": "tasklink-supermemory",
+  "version": "1.0.0",
+  "description": "Semantic search helpers for TaskLink",
+  "main": "search.js",
+  "scripts": {
+    "test-search": "node -e \"require('./search').searchTasks('demo').then(console.log).catch(console.error)\""
+  },
+  "dependencies": {
+    "openai": "^4.76.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "tasklink-replay-engine",
+  "version": "1.0.0",
+  "description": "Playwright runner for TaskLink scripts",
+  "main": "runner.js",
+  "scripts": {
+    "run": "node runner.js"
+  },
+  "dependencies": {
+    "playwright": "^1.51.1"
+  }
+}

@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local DB & Playwright profile (do not commit)
+backend/db/*.db
+backend/db/*.db-shm
+backend/db/*.db-wal
+replay-engine/.tasklink-profile/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
